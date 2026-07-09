@@ -1,0 +1,6 @@
+{
+  "name": "Benim Seat Covers",
+  "description": "Premium luxury custom-fit automotive seat covers for Tesla, BMW, Mercedes-Benz, Audi, and other elite vehicle brands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
